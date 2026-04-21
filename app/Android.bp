@@ -14,6 +14,8 @@ android_app {
     resource_dirs: ["src/main/res"],
     manifest: "src/main/AndroidManifest.xml",
 
+    overrides: ["Camera2"],
+
     sdk_version: "35",
     product_specific: true,
 
